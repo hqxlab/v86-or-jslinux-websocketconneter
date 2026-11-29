@@ -101,4 +101,4 @@ Disclaimer & Practical Considerations
 
 · Educational Purpose Only: This project is intended solely for learning low-level network protocol principles (WebSocket, Ethernet frames, TUN/TAP, Policy Routing). Do not use it for any illegal network activities. <br>
 · Permissions: Creating TAP devices, modifying routing tables, and **sending raw Ethernet frames require root privileges**. <br>
-· Performance & Latency: Public relay nodes are located overseas, resulting in high latency (several hundred milliseconds) and possible rate-limiting. It is suitable only for technical verification or as a temporary backup channel, not as a daily primary network. Public relays (like relay.widgetry.org) may be unstable; it is recommended to host your own local websockproxy service for a better experience.
+· Performance & Latency: It is suitable only for technical verification or as a temporary backup channel, not as a daily primary network. Public relays (like relay.widgetry.org) may be unstable; it is recommended to host your own local websockproxy service for a better experience.
